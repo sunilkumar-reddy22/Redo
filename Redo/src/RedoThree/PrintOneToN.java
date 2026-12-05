@@ -10,7 +10,8 @@ public class PrintOneToN {
             System.out.println(n);
             return;
         }
-        System.out.println(n);
         num(n -1);
+        System.out.println(n);
+       // num(n -1);
     }
 }
