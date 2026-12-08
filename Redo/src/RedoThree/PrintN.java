@@ -10,9 +10,10 @@ public class PrintN {
             if (n == 0) {
                 return;
             }
+        System.out.print(" " + n);
             OneToN(n - 1);
             //It prints the numbers while data is removing from the stack.
-            System.out.println(n);
+            System.out.print(" " + n);
         }
     }
 
