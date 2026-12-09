@@ -12,7 +12,7 @@ public class SumOfNum {
         while(n > 0){
             int ans = 0;
             int rem = n % 10;
-            ans = 10 * ans +rem;
+            ans = 10 * ans + rem;
             sum = sum + ans;
             n = n / 10;
         }
