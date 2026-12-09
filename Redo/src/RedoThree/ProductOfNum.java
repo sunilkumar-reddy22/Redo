@@ -2,7 +2,7 @@ package RedoThree;
 
 public class ProductOfNum {
     public static void main(String[] args) {
-        int n = 1246;
+        int n = 22;
       int ans =  product(n);
         System.out.println(ans);
     }
