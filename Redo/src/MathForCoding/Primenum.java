@@ -11,10 +11,12 @@ public class Primenum {
         if(n <= 1){
             return false;
         }
-        if(c * c <= n){
+
+        while(c * c <= n){
             if(n % c == 0){
                 return false;
             }
+            c++;
         }
         return true;
     }
