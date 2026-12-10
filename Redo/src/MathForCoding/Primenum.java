@@ -2,9 +2,11 @@ package MathForCoding;
 
 public class Primenum {
     public static void main(String[] args) {
-        int n = 23;
-       boolean ans = find(n);
-        System.out.println(ans);
+        int n = 18;
+        for(int i = 1; i <= n; i++){
+            boolean ans = find(i);
+            System.out.println(i + " " + ans);
+        }
     }
     static boolean find(int n){
         int c = 2;
